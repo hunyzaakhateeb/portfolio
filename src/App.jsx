@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import FluidBackground from './components/FluidBackground';
 import Hero from './components/Hero';
 import CharacterCameo from './components/CharacterCameo';
@@ -83,6 +84,7 @@ export default function App() {
           <ContactSection />
         </main>
       </div>
+      <Analytics />
     </>
   );
 }
